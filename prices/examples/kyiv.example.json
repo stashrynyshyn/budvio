@@ -1,0 +1,48 @@
+{
+  "$comment": "ПРИКЛАД ФОРМАТУ. Числа й джерела нижче — НЕ реальні ціни, а заповнювачі, щоб показати структуру. Калькулятор цей файл не читає, а всі записи мають verified: false.",
+  "version": 2,
+  "city": "kyiv",
+  "currency": "UAH",
+  "maxAgeDays": 180,
+  "prices": [
+    {
+      "item": "floor:screed",
+      "name": "ПРИКЛАД — стяжка цементно-піщана, 50 мм (робота)",
+      "category": "floor",
+      "part": "labour",
+      "unit": "м²",
+      "amount": 111,
+      "source": { "name": "ПРИКЛАД — прайс бригади А", "url": "https://example.com/brigade-a" },
+      "checkedAt": "2026-10-01",
+      "verified": false,
+      "method": "manual",
+      "note": "Заповнювач, не ціна."
+    },
+    {
+      "item": "floor:screed",
+      "name": "ПРИКЛАД — стяжка підлоги під ключ (робота)",
+      "category": "floor",
+      "part": "labour",
+      "unit": "м²",
+      "amount": 222,
+      "source": { "name": "ПРИКЛАД — прайс бригади Б", "url": "https://example.com/brigade-b" },
+      "checkedAt": "2026-10-02",
+      "verified": false,
+      "method": "import",
+      "note": "Друге джерело для тієї самої роботи: калькулятор узяв би медіану."
+    },
+    {
+      "item": "floor:covering",
+      "name": "ПРИКЛАД — ламінат 32 клас, 8 мм",
+      "category": "floor",
+      "part": "material",
+      "level": "standard",
+      "unit": "м²",
+      "amount": 333,
+      "source": { "name": "ПРИКЛАД — магазин", "url": "https://example.com/shop/laminate", "id": "example-shop" },
+      "checkedAt": "2026-10-03",
+      "verified": false,
+      "method": "auto"
+    }
+  ]
+}

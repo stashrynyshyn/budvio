@@ -1,0 +1,24 @@
+{
+  "$comment": "Реєстр позицій кошторису. Ключ (key) пов'язує позицію калькулятора з рядком у каталозі цін. Не змінюйте ключі й одиниці без зміни коду калькулятора.",
+  "items": [
+    { "key": "floor:demolition", "label": "Демонтаж старого покриття підлоги", "unit": "м²", "material": false, "labour": true },
+    { "key": "floor:screed", "label": "Стяжка підлоги", "unit": "м²", "material": true, "labour": true },
+    { "key": "floor:covering", "label": "Укладання підлогового покриття", "unit": "м²", "material": true, "labour": true },
+    { "key": "floor:tile", "label": "Укладання плитки на підлогу", "unit": "м²", "material": true, "labour": true },
+    { "key": "floor:skirting", "label": "Плінтус", "unit": "м.п.", "material": true, "labour": true },
+    { "key": "walls:demolition", "label": "Зняття старого оздоблення стін", "unit": "м²", "material": false, "labour": true },
+    { "key": "walls:plaster", "label": "Штукатурення й вирівнювання стін", "unit": "м²", "material": true, "labour": true },
+    { "key": "walls:paint", "label": "Шпаклювання й фарбування стін", "unit": "м²", "material": true, "labour": true },
+    { "key": "walls:tiles", "label": "Облицювання стін плиткою", "unit": "м²", "material": true, "labour": true },
+    { "key": "walls:backsplash", "label": "Плитковий фартух", "unit": "м²", "material": true, "labour": true },
+    { "key": "ceiling:demolition", "label": "Очищення старої стелі", "unit": "м²", "material": false, "labour": true },
+    { "key": "ceiling:putty", "label": "Шпаклювання стелі", "unit": "м²", "material": true, "labour": true },
+    { "key": "ceiling:paint", "label": "Фарбування стелі", "unit": "м²", "material": true, "labour": true },
+    { "key": "electrical:cable", "label": "Прокладання кабелю", "unit": "м.п.", "material": true, "labour": true },
+    { "key": "electrical:points", "label": "Розетки й вимикачі", "unit": "шт", "material": true, "labour": true },
+    { "key": "electrical:lights", "label": "Встановлення світильників", "unit": "шт", "material": true, "labour": true },
+    { "key": "plumbing:demolition", "label": "Демонтаж старої сантехніки", "unit": "шт", "material": false, "labour": true },
+    { "key": "plumbing:pipes", "label": "Розведення труб водопостачання й каналізації", "unit": "точка", "material": true, "labour": true },
+    { "key": "plumbing:fixtures", "label": "Встановлення сантехприладів", "unit": "шт", "material": true, "labour": true }
+  ]
+}

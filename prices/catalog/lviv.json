@@ -1,0 +1,185 @@
+{
+  "$comment": "Публічні львівські прайси, звірені 2026-10-22. Лише ціни РОБІТ; матеріали лишаються демонстраційними. Частина прайсів має мінімальні/орієнтовні ставки. Потрібна повторна перевірка перед комерційним використанням.",
+  "version": 2,
+  "city": "lviv",
+  "currency": "UAH",
+  "maxAgeDays": 180,
+  "prices": [
+    {
+      "item": "floor:screed",
+      "name": "Влаштування стяжки підлоги",
+      "category": "floor",
+      "part": "labour",
+      "unit": "м²",
+      "amount": 350,
+      "source": {
+        "name": "Remmo",
+        "url": "https://remmo.lviv.ua/"
+      },
+      "checkedAt": "2026-10-22",
+      "verified": true,
+      "method": "manual",
+      "note": "Від 350 грн/м²; ціна мінімальна, умови уточнювати."
+    },
+    {
+      "item": "floor:screed",
+      "name": "Стяжка підлоги по маяках до 5 см",
+      "category": "floor",
+      "part": "labour",
+      "unit": "м²",
+      "amount": 350,
+      "source": {
+        "name": "Наш Майстер",
+        "url": "https://nash-mayster.lviv.ua/bloh/179-prais-lyst-remont"
+      },
+      "checkedAt": "2026-10-22",
+      "verified": true,
+      "method": "manual",
+      "note": "Умови: до 5 см."
+    },
+    {
+      "item": "floor:covering",
+      "name": "Укладання ламінату",
+      "category": "floor",
+      "part": "labour",
+      "unit": "м²",
+      "amount": 300,
+      "source": {
+        "name": "Remmo",
+        "url": "https://remmo.lviv.ua/"
+      },
+      "checkedAt": "2026-10-22",
+      "verified": true,
+      "method": "manual",
+      "note": "Лише робота; для інших покриттів не застосовувати без уточнення."
+    },
+    {
+      "item": "floor:covering",
+      "name": "Укладання ламінату (середня опублікована)",
+      "category": "floor",
+      "part": "labour",
+      "unit": "м²",
+      "amount": 292,
+      "source": {
+        "name": "Rabotniki.ua",
+        "url": "https://www.rabotniki.ua/uk/price/ukladka-laminata-price/lvov"
+      },
+      "checkedAt": "2026-10-22",
+      "verified": true,
+      "method": "manual",
+      "note": "Агрегований орієнтир, не конкретна пропозиція. Лише для ламінату."
+    },
+    {
+      "item": "floor:tile",
+      "name": "Облицювання плиткою підлоги",
+      "category": "floor",
+      "part": "labour",
+      "unit": "м²",
+      "amount": 650,
+      "source": {
+        "name": "Наш Майстер",
+        "url": "https://nash-mayster.lviv.ua/bloh/179-prais-lyst-remont"
+      },
+      "checkedAt": "2026-10-22",
+      "verified": true,
+      "method": "manual",
+      "note": "Стандартне облицювання, складні формати окремо."
+    },
+    {
+      "item": "floor:tile",
+      "name": "Укладання плитки 60×60",
+      "category": "floor",
+      "part": "labour",
+      "unit": "м²",
+      "amount": 750,
+      "source": {
+        "name": "Під Ключ",
+        "url": "https://podkluch.com.ua/tsiny/"
+      },
+      "checkedAt": "2026-10-22",
+      "verified": true,
+      "method": "manual",
+      "note": "Лише формат 60×60; складні формати дорожчі."
+    },
+    {
+      "item": "walls:plaster",
+      "name": "Штукатурка стін до 2 см",
+      "category": "walls",
+      "part": "labour",
+      "unit": "м²",
+      "amount": 350,
+      "source": {
+        "name": "Remmo",
+        "url": "https://remmo.lviv.ua/"
+      },
+      "checkedAt": "2026-10-22",
+      "verified": true,
+      "method": "manual",
+      "note": "Лише робота; товщина до 2 см."
+    },
+    {
+      "item": "walls:plaster",
+      "name": "Штукатурка стін по маяках",
+      "category": "walls",
+      "part": "labour",
+      "unit": "м²",
+      "amount": 300,
+      "source": {
+        "name": "Наш Майстер",
+        "url": "https://nash-mayster.lviv.ua/bloh/179-prais-lyst-remont"
+      },
+      "checkedAt": "2026-10-22",
+      "verified": true,
+      "method": "manual",
+      "note": "Лише робота; умови основи уточнювати."
+    },
+    {
+      "item": "ceiling:putty",
+      "name": "Шпаклювання стелі",
+      "category": "ceiling",
+      "part": "labour",
+      "unit": "м²",
+      "amount": 240,
+      "source": {
+        "name": "Наш Майстер",
+        "url": "https://nash-mayster.lviv.ua/bloh/179-prais-lyst-remont"
+      },
+      "checkedAt": "2026-10-22",
+      "verified": true,
+      "method": "manual",
+      "note": "Лише робота."
+    },
+    {
+      "item": "ceiling:putty",
+      "name": "Шпаклювання стелі",
+      "category": "ceiling",
+      "part": "labour",
+      "unit": "м²",
+      "amount": 286,
+      "source": {
+        "name": "Budver",
+        "url": "https://budver.com/masters/shtukaturno-malyarni-roboti/lviv"
+      },
+      "checkedAt": "2026-10-22",
+      "verified": true,
+      "method": "manual",
+      "note": "Ціна від 286 грн/м²."
+    },
+    {
+      "item": "ceiling:paint",
+      "name": "Фарбування стелі у два шари",
+      "category": "ceiling",
+      "part": "labour",
+      "unit": "м²",
+      "amount": 180,
+      "source": {
+        "name": "Наш Майстер",
+        "url": "https://nash-mayster.lviv.ua/bloh/179-prais-lyst-remont"
+      },
+      "checkedAt": "2026-10-22",
+      "verified": true,
+      "method": "manual",
+      "note": "Лише робота, два шари."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "$comment": "ПРИКЛАД реєстру джерел. Назви й посилання — заповнювачі.",
+  "version": 1,
+  "sources": [
+    {
+      "id": "example-shop",
+      "name": "ПРИКЛАД — будівельний магазин",
+      "url": "https://example.com/shop",
+      "kind": "store",
+      "cities": ["kyiv", "lviv"],
+      "update": "auto",
+      "adapter": "file",
+      "note": "Прайс-лист у CSV, який магазин надсилає щомісяця."
+    },
+    {
+      "id": "example-brigade",
+      "name": "ПРИКЛАД — прайс бригади",
+      "url": "https://example.com/brigade-a",
+      "kind": "contractor",
+      "cities": ["lviv"],
+      "update": "manual"
+    }
+  ]
+}

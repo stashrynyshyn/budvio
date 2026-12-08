@@ -1,0 +1,64 @@
+{
+  "$comment": "З яких матеріалів складається позиція кошторису. layers — кількість шарів (для basis=layer) або товщина в мм (для basis=mm). wastePercent — запас на підрізку, втрати й нерівності. Це припущення розрахунку, а не характеристики товарів: норму витрати бере калькулятор із картки товару. Не змінюйте без розробника.",
+  "version": 1,
+  "recipes": [
+    { "item": "floor:screed", "components": [{ "slot": "mix", "category": "screed-mix", "layers": 50, "wastePercent": 5 }] },
+    {
+      "item": "floor:covering",
+      "components": [
+        { "slot": "laminate", "category": "laminate", "layers": 1, "wastePercent": 7 },
+        { "slot": "underlay", "category": "underlay", "layers": 1, "wastePercent": 5 }
+      ]
+    },
+    {
+      "item": "floor:tile",
+      "components": [
+        { "slot": "tile", "category": "tile", "layers": 1, "wastePercent": 10 },
+        { "slot": "adhesive", "category": "tile-adhesive", "layers": 1, "wastePercent": 5 },
+        { "slot": "grout", "category": "grout", "layers": 1, "wastePercent": 10 }
+      ]
+    },
+    { "item": "floor:skirting", "components": [{ "slot": "skirting", "category": "skirting", "layers": 1, "wastePercent": 5 }] },
+    { "item": "walls:plaster", "components": [{ "slot": "plaster", "category": "plaster", "layers": 10, "wastePercent": 5 }] },
+    {
+      "item": "walls:paint",
+      "components": [
+        { "slot": "primer", "category": "primer", "layers": 1, "wastePercent": 5 },
+        { "slot": "putty", "category": "putty-finish", "layers": 1, "wastePercent": 5 },
+        { "slot": "paint", "category": "paint-wall", "layers": 2, "wastePercent": 5 }
+      ]
+    },
+    {
+      "item": "walls:tiles",
+      "components": [
+        { "slot": "tile", "category": "tile", "layers": 1, "wastePercent": 10 },
+        { "slot": "adhesive", "category": "tile-adhesive", "layers": 1, "wastePercent": 5 },
+        { "slot": "grout", "category": "grout", "layers": 1, "wastePercent": 10 }
+      ]
+    },
+    {
+      "item": "walls:backsplash",
+      "components": [
+        { "slot": "tile", "category": "tile", "layers": 1, "wastePercent": 10 },
+        { "slot": "adhesive", "category": "tile-adhesive", "layers": 1, "wastePercent": 5 },
+        { "slot": "grout", "category": "grout", "layers": 1, "wastePercent": 10 }
+      ]
+    },
+    {
+      "item": "ceiling:putty",
+      "components": [
+        { "slot": "primer", "category": "primer", "layers": 1, "wastePercent": 5 },
+        { "slot": "putty", "category": "putty-finish", "layers": 1, "wastePercent": 5 }
+      ]
+    },
+    { "item": "ceiling:paint", "components": [{ "slot": "paint", "category": "paint-ceiling", "layers": 2, "wastePercent": 5 }] },
+    { "item": "electrical:cable", "components": [{ "slot": "cable", "category": "cable", "layers": 1, "wastePercent": 10 }] },
+    {
+      "item": "electrical:points",
+      "components": [
+        { "slot": "device", "category": "socket", "layers": 1, "wastePercent": 0 },
+        { "slot": "box", "category": "socket-box", "layers": 1, "wastePercent": 0 }
+      ]
+    }
+  ]
+}

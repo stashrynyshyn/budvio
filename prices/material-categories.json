@@ -1,0 +1,21 @@
+{
+  "$comment": "Типи матеріалів. compareBy — характеристики, які мають збігатися, щоб товари вважались рівноцінними: калькулятор бере медіану лише серед товарів з однаковими значеннями цих характеристик. basis — як задано норму витрати: layer = на один шар, mm = на 1 мм товщини. Не змінюйте без розробника.",
+  "version": 1,
+  "categories": [
+    { "id": "primer", "label": "Ґрунтовка", "units": ["л", "кг"], "basis": "layer", "compareBy": [{ "key": "purpose", "label": "Призначення" }] },
+    { "id": "putty-finish", "label": "Шпаклівка фінішна", "units": ["кг"], "basis": "mm", "compareBy": [{ "key": "base", "label": "Основа" }] },
+    { "id": "paint-wall", "label": "Фарба для стін", "units": ["л"], "basis": "layer", "compareBy": [{ "key": "washClass", "label": "Клас стійкості до миття (EN 13300)" }, { "key": "sheen", "label": "Ступінь блиску" }] },
+    { "id": "paint-ceiling", "label": "Фарба для стелі", "units": ["л"], "basis": "layer", "compareBy": [{ "key": "sheen", "label": "Ступінь блиску" }] },
+    { "id": "plaster", "label": "Штукатурка", "units": ["кг"], "basis": "mm", "compareBy": [{ "key": "base", "label": "Основа" }] },
+    { "id": "screed-mix", "label": "Суміш для стяжки", "units": ["кг"], "basis": "mm", "compareBy": [{ "key": "type", "label": "Тип суміші" }] },
+    { "id": "laminate", "label": "Ламінат", "units": ["м²"], "basis": "layer", "compareBy": [{ "key": "wearClass", "label": "Клас зносостійкості" }, { "key": "thicknessMm", "label": "Товщина, мм" }] },
+    { "id": "underlay", "label": "Підкладка під ламінат", "units": ["м²"], "basis": "layer", "compareBy": [{ "key": "thicknessMm", "label": "Товщина, мм" }, { "key": "material", "label": "Матеріал" }] },
+    { "id": "tile", "label": "Плитка", "units": ["м²"], "basis": "layer", "compareBy": [{ "key": "material", "label": "Матеріал" }, { "key": "format", "label": "Формат" }] },
+    { "id": "tile-adhesive", "label": "Клей для плитки", "units": ["кг"], "basis": "layer", "compareBy": [{ "key": "class", "label": "Клас за EN 12004" }] },
+    { "id": "grout", "label": "Фуга", "units": ["кг"], "basis": "layer", "compareBy": [{ "key": "class", "label": "Клас за EN 13888" }] },
+    { "id": "skirting", "label": "Плінтус", "units": ["м.п."], "basis": "layer", "compareBy": [{ "key": "material", "label": "Матеріал" }, { "key": "heightMm", "label": "Висота, мм" }] },
+    { "id": "cable", "label": "Кабель", "units": ["м.п."], "basis": "layer", "compareBy": [{ "key": "type", "label": "Марка" }, { "key": "section", "label": "Переріз" }] },
+    { "id": "socket", "label": "Розетка або вимикач", "units": ["шт"], "basis": "layer", "compareBy": [{ "key": "type", "label": "Тип" }] },
+    { "id": "socket-box", "label": "Підрозетник", "units": ["шт"], "basis": "layer", "compareBy": [{ "key": "wall", "label": "Тип стіни" }] }
+  ]
+}
